@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.6.1](https://github.com/cloudnative-pg/cnpg-i/compare/v0.6.0...v0.6.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **ci:** drop stdout from check-uncommitted ([ab14bf5](https://github.com/cloudnative-pg/cnpg-i/commit/ab14bf5c4df7186f073498605160b83e6b8142d2))
+* **deps:** update all non-major go dependencies ([#364](https://github.com/cloudnative-pg/cnpg-i/issues/364)) ([844533c](https://github.com/cloudnative-pg/cnpg-i/commit/844533cefd64337214e051d8b77e6301b351269f))
+* **deps:** update module google.golang.org/grpc to v1.83.0 ([#358](https://github.com/cloudnative-pg/cnpg-i/issues/358)) ([fe95b9b](https://github.com/cloudnative-pg/cnpg-i/commit/fe95b9b1c6423ac98ef79d4f3c2e093df598351c))
+* **deps:** update module google.golang.org/grpc to v1.84.0 ([#370](https://github.com/cloudnative-pg/cnpg-i/issues/370)) ([a5b438f](https://github.com/cloudnative-pg/cnpg-i/commit/a5b438fabda5f922740770d8c9e4c190a620c0ed))
+* **deps:** update module google.golang.org/grpc to v1.85.0 ([b04b193](https://github.com/cloudnative-pg/cnpg-i/commit/b04b1932f46867c9a3334f7ee20d72073abbcd55))
+* **deps:** update module google.golang.org/grpc to v1.85.1 ([b0d965f](https://github.com/cloudnative-pg/cnpg-i/commit/b0d965f589fdf696da2c1c41031c2e8a1f759148))
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#394](https://github.com/cloudnative-pg/cnpg-i/issues/394)) ([f107927](https://github.com/cloudnative-pg/cnpg-i/commit/f10792756030f706973b9040ea15c728968f4d2f))
+
 ## [0.6.0](https://github.com/cloudnative-pg/cnpg-i/compare/v0.5.0...v0.6.0) (2026-07-20)
 
 
