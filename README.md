@@ -86,6 +86,9 @@ Explore real-world applications of CNPG-I:
 - [CNPG-I Scale-to-Zero Plugin](https://github.com/xataio/cnpg-i-scale-to-zero):
   A plugin that automatically hibernates inactive CloudNativePG clusters to
   optimize resource usage and reduce costs.
+- [CNPG pg_dump Backup Plugin](https://github.com/odit-services/cnpg-plugin-pgdump):
+  A plugin that performs logical PostgreSQL backups with `pg_dump -Fc`,
+  uploading one dump per database to S3.
   
 ---
 
